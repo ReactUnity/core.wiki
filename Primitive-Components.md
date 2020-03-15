@@ -4,7 +4,7 @@ In addition to their specific properties, all the primitive components also supp
 
 View is the most basic component. It acts as a container that groups other components together.
 
-[view](images/view.png)
+![view](images/view.png)
 
 ### button
 
