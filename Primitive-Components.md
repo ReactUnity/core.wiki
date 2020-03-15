@@ -10,7 +10,7 @@ View is the most basic component. It acts as a container that groups other compo
 
 A clickable view.
 
-[button](images/button.png)
+![button](images/button.png)
 
 ### scroll
 
@@ -33,7 +33,7 @@ Supported properties:
 * `onSubmit`: Callback for when enter key is pressed
 * `onChange`: Callback for when the value has changed
 
-[input](images/input.png)
+![input](images/input.png)
 
 ### image
 
@@ -44,7 +44,7 @@ Supported properties:
 * `fit`: How the sprite will fit into the containing view
 * `tint`: The tint color of sprite
 
-[image](images/image.png)
+![image](images/image.png)
 
 ### toggle
 
@@ -54,4 +54,4 @@ Supported properties:
 * `value`: Initial boolean value for on/off
 * `onChange`: Callback for when the value has changed
 
-[toggle](images/toggle.png)
+![toggle](images/toggle.png)
