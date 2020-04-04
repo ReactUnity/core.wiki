@@ -6,4 +6,15 @@ This page shows some built-in high-level components that you can take advantage 
 
 ### Dropdown
 
+Dropdown is used to show a dropdown component with multiple options to choose from.
+
+It supports all properties of a reguler view and additional properties:
+* `value`: Initial value
+* `autoClose`: Whether to close the dropdown after a value is selected
+* `onChange`: Callback for when the value has changed
+
+![dropdown](images/dropdown.gif)
+
 ### Tooltip
+
+TBD
