@@ -17,4 +17,11 @@ It supports all properties of a reguler view and additional properties:
 
 ### Tooltip
 
-TBD
+Tooltip shows a popup when hovering over the element.
+
+It supports all properties of a reguler view and additional properties:
+* `tooltipContent`: Content to show when hovering over the element
+* `position`: Position of the tooltip. One of `left`, `right`, `top` or `bottom`
+* `offset`: Distance of the tooltip from the view
+
+![tooltip](images/tooltip.gif)
