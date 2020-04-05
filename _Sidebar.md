@@ -3,6 +3,7 @@
   * [Getting started](./Getting-started)
   * [Primitive Components](./Primitive-Components)
   * [High level Components](./High-level-Components)
+  * [Communication between Unity and React](./Communication-between-Unity-and-React)
   * [Feature List](./Feature-List)
 
 
