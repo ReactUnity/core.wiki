@@ -15,6 +15,7 @@
   * Opacity, z-index, interaction mode
   * Transform (translate, rotate, scale, pivot)
 * Unity UI events (onPointerDown, onSubmit etc.)
+* Standard high-level components: Dropdown, Tooltip, radio group)
 
 #### Experimental features
 
@@ -24,11 +25,11 @@
 
 ### WIP features
 
-* Standard high-level components (Dropdown, slider, radio group)
+* Native animations
+* Custom primitive components
 
 ### Planned features
 
-* Native animations
 * State based pseudo styling (hover, focus etc.)
 * Pseudo-element styling (scrollbar, placeholder etc.)
 * [Unity style sheets](https://docs.unity3d.com/Manual/UIE-USS.html) support
