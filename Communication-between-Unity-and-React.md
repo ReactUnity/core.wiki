@@ -5,7 +5,7 @@ You can set `NamedAssets` in the inspector:
 
 ![inspector](images/interop/inspector.png)
 
-After assigning, you can access your object in React side via the `NamedAssets` global variable. Here is an [example script](https://github.com/KurtGokhan/react-unity-full-sample/blob/master/react/src/interop/index.tsx) using `NamedAssets`. You can download the (full sample project)[https://github.com/KurtGokhan/react-unity-full-sample] and go to "Interop" scene to see this in action.
+After assigning, you can access your object in React side via the `NamedAssets` global variable. Here is an [example script](https://github.com/KurtGokhan/react-unity-full-sample/blob/master/react/src/interop/index.tsx) using `NamedAssets`. You can download the [full sample project](https://github.com/KurtGokhan/react-unity-full-sample) and go to "Interop" scene to see this in action.
 
 ![example](images/interop/example.gif)
 
