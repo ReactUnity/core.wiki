@@ -32,6 +32,7 @@
 
 * State based pseudo styling (hover, focus etc.)
 * Pseudo-element styling (scrollbar, placeholder etc.)
+* More primitive components: prefab, video, portal
 * Standard high-level components: Slider, Radio, Virtual Scroll
 * [Unity style sheets](https://docs.unity3d.com/Manual/UIE-USS.html) support
 
