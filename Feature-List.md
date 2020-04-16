@@ -14,19 +14,16 @@
   * Font size, style, asset, overflow
   * Opacity, z-index, interaction mode
   * Transform (translate, rotate, scale, pivot)
+  * [Text column wrapping](http://digitalnativestudios.com/forum/index.php?topic=1318.0) (experimental)
+  * Border radius (experimental)
+  * Box shadow (experimental)
 * Unity UI events (onPointerDown, onSubmit etc.)
 * Standard high-level components: Dropdown, Tooltip
-
-#### Experimental features
-
-* [Text column wrapping](http://digitalnativestudios.com/forum/index.php?topic=1318.0)
-* Border radius
-* Box shadow
+* Custom primitive components
 
 ### WIP features
 
-* Native animations
-* Custom primitive components
+* Native animations/transitions
 
 ### Planned features
 
