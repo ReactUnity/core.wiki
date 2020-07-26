@@ -9,13 +9,13 @@ The recommended project structure is having a `react` folder next to your `Asset
   /ProjectSettings
   /react
     ...
+    /src
     /package.json
-    /index.tsx
+    /tsconfig.json
 ```
 
 For best development experience, using Typescript and Visual Studio Code is strongly recommended. This package has Typescript types built-in and Intellisense will help you greatly when writing code.
 
-## Technical details
+## Caveats
 
-- For technical reasons the output file must be a single file that bundles all dependencies.
 - You can add npm packages to your project. However, packages depending on DOM or other platform-specific APIs will not work. For example, you can use `react-motion` but you cannot use `react-spring` because it depends on DOM.
