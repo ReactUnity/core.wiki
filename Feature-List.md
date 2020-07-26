@@ -25,13 +25,13 @@
 
 ### WIP features
 
-* Native animations/transitions
+* CSS
 
 ### Planned features
 
 * State based pseudo styling (hover, focus etc.)
 * Pseudo-element styling (scrollbar, placeholder etc.)
+* Native animations/transitions
 * More primitive components: prefab, video, portal
 * More high-level components: Slider, Radio, Virtual Scroll, Video Player
-* Stylesheet support
 
