@@ -13,4 +13,3 @@ Layout is done with Flexbox layout system, a popular system that exists in most 
 If you are building data-driven UI for applications with complex UI interactions, this package is just for you. This package solves the lack of data-binding and declarative UI development in Unity. If you are making a game with no significant focus on UI, this package may not be for you. This package is more for an enterprise application. But you are free to use it in any way you want. Please note however, there is a paradigm shift and learning curve that comes with switching from a conventional method to a new one.
 
 In short, this package provides all advantages of React. React is a strong framework and it is used in Web, Desktop and Mobile application development, for a good reason. Even some games use web technologies for UI. You may not know that [UI in Battlefield 1 was created using React](https://github.com/mobxjs/mobx/issues/681#issuecomment-375481599).
-

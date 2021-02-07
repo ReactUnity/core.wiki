@@ -30,7 +30,7 @@ Supported properties:
 * `value`: Initial value of the field
 * `placeholder`: The placeholder text to show when field is empty
 * `readonly`: Is the field editable
-* `onSubmit`: Callback for when enter key is pressed
+* `onReturn`: Callback for when enter key or other submit keys are pressed
 * `onChange`: Callback for when the value has changed
 
 ![input](images/input.png)

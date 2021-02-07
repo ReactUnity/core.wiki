@@ -10,6 +10,10 @@
   * Anchor
 * Styling
   * Flex layout with [yoga](https://yogalayout.com)
+  * CSS
+    * CSS3 selectors
+    * States (`:hover`, `:active`, `:focus`, `:focus-within`, `:focus-visible`)
+    * Pseudo-elemenets (`_placeholder`, `:before`, `:after`) 
   * Border width/color
   * Background color/image
   * Font size, style, asset, overflow
@@ -20,18 +24,12 @@
   * Box shadow (experimental)
   * Cursor (experimental) (WebGL)
 * Unity UI events (onPointerDown, onSubmit etc.)
-* Standard high-level components: Dropdown, Tooltip
+* Standard high-level components: Dropdown, Tooltip, Slider
 * Custom primitive components
-
-### WIP features
-
-* CSS
 
 ### Planned features
 
-* State based pseudo styling (hover, focus etc.)
-* Pseudo-element styling (scrollbar, placeholder etc.)
 * Native animations/transitions
 * More primitive components: prefab, video, portal
-* More high-level components: Slider, Radio, Virtual Scroll, Video Player
+* More high-level components: Radio, Virtual Scroll, Video Player
 
