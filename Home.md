@@ -1,5 +1,7 @@
 Welcome to the React Unity wiki. 
 
+> Please note that this wiki is under construction and some information is outdated.
+
 ## Overview
 
 React Unity is a package that aims to overhaul the way UI in Unity3D applications are developed. 
