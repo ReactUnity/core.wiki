@@ -7,9 +7,11 @@
   * Text input
   * Toggle
   * Image
+  * Video
   * Anchor
+  * Render texture & 3D object
 * Styling
-  * Flex layout with [yoga](https://yogalayout.com)
+  * Flex layout
   * CSS
     * CSS3 selectors
     * States (`:hover`, `:active`, `:focus`, `:focus-within`, `:focus-visible`)
@@ -26,10 +28,13 @@
 * Unity UI events (onPointerDown, onSubmit etc.)
 * Standard high-level components: Dropdown, Tooltip, Slider
 * Custom primitive components
+* Runtime & Editor GUI support
+* Webpack & Hot Module Replacement
 
 ### Planned features
 
 * Native animations/transitions
+* CSS Media Queries
 * More primitive components: prefab, video, portal
 * More high-level components: Radio, Virtual Scroll, Video Player
 
