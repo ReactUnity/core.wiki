@@ -1,6 +1,6 @@
 Welcome to the React Unity wiki. 
 
-> Please note that this wiki is under construction and some information is outdated.
+> ⚠️ Note that this Wiki is severely outdated. Please visit the [main website](https://reactunity.github.io/).
 
 ## Overview
 
